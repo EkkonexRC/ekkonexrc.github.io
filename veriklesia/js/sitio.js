@@ -92,7 +92,7 @@
     volver.addEventListener('click', function () { ruta.pop(); pon(); cuerpo.focus({ preventScroll: true }); });
     $('.asis-x', as).addEventListener('click', cierra);
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !as.hidden) cierra(); });
-    // rcolques.github.io/#asistente lo abre solo; #asistente-precios abre ese tema
+    // ekkonexrc.github.io/veriklesia/#asistente lo abre solo; #asistente-precios abre ese tema
     var h = function () { if (location.hash.indexOf('#asistente') === 0) abre(location.hash.slice(11)); };
     h(); window.addEventListener('hashchange', h);
   }
