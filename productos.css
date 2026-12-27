@@ -1,0 +1,19 @@
+@font-face{font-family:Archivo;src:url(veriklesia/fonts/archivo.woff2) format("woff2");font-display:swap}
+:root{--c:#14245e;--t:#1c2233;--s:#f4f5f9}
+*{box-sizing:border-box}body{margin:0;font:17px/1.6 Archivo,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;color:var(--t);background:#fff}
+a{color:var(--c)}img{max-width:100%;height:auto}
+.salto{position:absolute;left:-999px}.salto:focus{left:8px;top:8px;background:#fff;padding:8px;z-index:9}
+.ancho{max-width:1080px;margin:0 auto;padding:0 20px}
+.cab{border-bottom:1px solid #e1e4ec}.cab .ancho{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;padding-top:12px;padding-bottom:12px}
+.marca{display:flex;align-items:center;gap:10px;font-weight:700;font-size:21px;text-decoration:none}
+.cab nav{display:flex;gap:18px;flex-wrap:wrap}.cab nav a{text-decoration:none}
+.portada{background:var(--c);color:#fff;padding:52px 0}.portada h1{font-size:clamp(28px,5vw,44px);line-height:1.15;margin:0 0 14px;max-width:760px}.portada p{max-width:680px;margin:0 0 22px}.portada a{color:#fff}
+.fila{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.bt{display:inline-block;padding:12px 22px;border-radius:8px;text-decoration:none;font-weight:700;background:var(--c);color:#fff;border:2px solid var(--c)}
+.portada .bt{background:#fff;color:var(--c);border-color:#fff}
+.pronto{display:inline-block;padding:12px 22px;border-radius:8px;border:2px dashed currentColor;font-weight:700}
+section.franja{padding:46px 0}section.gris{background:var(--s)}h2{color:var(--c);font-size:28px;line-height:1.2;margin:0 0 18px}h3{margin:0 0 6px;color:var(--c);font-size:19px}
+.rejilla{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.baja{background:#fff;border:1px solid #e1e4ec;border-radius:12px;padding:20px}.baja p{margin:0 0 8px}
+figure{margin:0}figure img{border:1px solid #d5d9e3;border-radius:10px;display:block}figcaption{font-size:14px;color:#5b6275;margin-top:6px}
+.pie{background:#0d1740;color:#dfe3f3;padding:34px 0;font-size:15px}.pie a{color:#fff}.pie .rejilla{margin-bottom:18px}.pie a.l{display:block}

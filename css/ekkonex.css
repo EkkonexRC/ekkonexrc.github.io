@@ -53,6 +53,7 @@ p{margin:0;text-wrap:pretty}a{color:inherit;text-underline-offset:4px}
 .ficha h3{font-size:clamp(24px,2.5vw,32px);margin:26px 0 12px}.ficha .tx>p{color:var(--gris)}
 .ficha ul{list-style:none;padding:0;margin:24px 0 0}.ficha li{padding:12px 0 12px 30px;border-top:1px solid var(--linea);position:relative}
 .ficha li::before{content:"";position:absolute;left:3px;top:20px;width:10px;height:10px;border:solid var(--naranja);border-width:3px 3px 0 0;transform:rotate(45deg)}
+.vista{background:var(--naranja);display:flex;align-items:center;padding:clamp(22px,3vw,44px)}.vista img{width:100%;border:6px solid #050b17;border-radius:10px}
 .papeles{background:var(--naranja);position:relative;min-height:460px;overflow:hidden}
 .papeles img{position:absolute;width:58%;border:1px solid var(--linea)}
 .papeles img:nth-child(1){left:36%;top:9%}.papeles img:nth-child(2){left:22%;top:21%}.papeles img:nth-child(3){left:8%;top:33%}
